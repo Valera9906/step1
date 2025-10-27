@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bookstore name="Книжный рай">
+  <authors>
+    <author>
+      <id>1</id>
+      <name>Лев Толстой</name>
+    </author>
+    <author>
+      <id>2</id>
+      <name>Федор Достоевский</name>
+    </author>
+    <author>
+      <id>3</id>
+      <name>Александр Пушкин</name>
+    </author>
+    <author>
+      <id>4</id>
+      <name>Антон Чехов</name>
+    </author>
+    <author>
+      <id>5</id>
+      <name>Николай Гоголь</name>
+    </author>
+    <author>
+      <id>6</id>
+      <name>Михаил Булгаков</name>
+    </author>
+    <author>
+      <id>7</id>
+      <name>Иван Тургенев</name>
+    </author>
+    <author>
+      <id>8</id>
+      <name>Владимир Набоков</name>
+    </author>
+    <author>
+      <id>9</id>
+      <name>Михаил Лермонтов</name>
+    </author>
+    <author>
+      <id>10</id>
+      <name>Сергей Есенин</name>
+    </author>
+    <author>
+      <id>11</id>
+      <name>Александр Дюма</name>
+    </author>
+    <author>
+      <id>12</id>
+      <name>Артур Конан Дойл</name>
+    </author>
+    <author>
+      <id>13</id>
+      <name>Агата Кристи</name>
+    </author>
+    <author>
+      <id>14</id>
+      <name>Джоан Роулинг</name>
+    </author>
+    <author>
+      <id>15</id>
+      <name>Джон Толкин</name>
+    </author>
+  </authors>
+  <books>
+    <book>
+      <id>1</id>
+      <title>Война и мир</title>
+      <author_id>1</author_id>
+      <price>1200</price>
+    </book>
+    <book>
+      <id>2</id>
+      <title>Анна Каренина</title>
+      <author_id>1</author_id>
+      <price>900</price>
+    </book>
+    <book>
+      <id>3</id>
+      <title>Преступление и наказание</title>
+      <author_id>2</author_id>
+      <price>850</price>
+    </book>
+    <book>
+      <id>4</id>
+      <title>Идиот</title>
+      <author_id>2</author_id>
+      <price>800</price>
+    </book>
+    <book>
+      <id>5</id>
+      <title>Евгений Онегин</title>
+      <author_id>3</author_id>
+      <price>600</price>
+    </book>
+    <book>
+      <id>6</id>
+      <title>Вишневый сад</title>
+      <author_id>4</author_id>
+      <price>450</price>
+    </book>
+    <book>
+      <id>7</id>
+      <title>Мертвые души</title>
+      <author_id>5</author_id>
+      <price>750</price>
+    </book>
+    <book>
+      <id>8</id>
+      <title>Мастер и Маргарита</title>
+      <author_id>6</author_id>
+      <price>950</price>
+    </book>
+    <book>
+      <id>9</id>
+      <title>Отцы и дети</title>
+      <author_id>7</author_id>
+      <price>550</price>
+    </book>
+    <book>
+      <id>10</id>
+      <title>Лолита</title>
+      <author_id>8</author_id>
+      <price>800</price>
+    </book>
+    <book>
+      <id>11</id>
+      <title>Герой нашего времени</title>
+      <author_id>9</author_id>
+      <price>650</price>
+    </book>
+    <book>
+      <id>12</id>
+      <title>Три мушкетера</title>
+      <author_id>11</author_id>
+      <price>700</price>
+    </book>
+    <book>
+      <id>13</id>
+      <title>Шерлок Холмс</title>
+      <author_id>12</author_id>
+      <price>680</price>
+    </book>
+    <book>
+      <id>14</id>
+      <title>Гарри Поттер</title>
+      <author_id>14</author_id>
+      <price>950</price>
+    </book>
+    <book>
+      <id>15</id>
+      <title>Властелин колец</title>
+      <author_id>15</author_id>
+      <price>1100</price>
+    </book>
+  </books>
+  <customers>
+    <customer>
+      <id>1</id>
+      <name>Валерий</name>
+      <balance>5300.0</balance>
+    </customer>
+  </customers>
+  <inventory>
+    <stock book_id="1">14</stock>
+    <stock book_id="2">15</stock>
+    <stock book_id="3">15</stock>
+    <stock book_id="4">15</stock>
+    <stock book_id="5">15</stock>
+    <stock book_id="6">15</stock>
+    <stock book_id="7">15</stock>
+    <stock book_id="8">15</stock>
+    <stock book_id="9">15</stock>
+    <stock book_id="10">15</stock>
+    <stock book_id="11">15</stock>
+    <stock book_id="12">14</stock>
+    <stock book_id="13">15</stock>
+    <stock book_id="14">15</stock>
+    <stock book_id="15">13</stock>
+  </inventory>
+  <next_order_id>12</next_order_id>
+</bookstore>

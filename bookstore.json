@@ -1,0 +1,196 @@
+{
+  "name": "Книжный рай",
+  "authors": [
+    {
+      "author_id": 1,
+      "name": "Лев Толстой"
+    },
+    {
+      "author_id": 2,
+      "name": "Федор Достоевский"
+    },
+    {
+      "author_id": 3,
+      "name": "Александр Пушкин"
+    },
+    {
+      "author_id": 4,
+      "name": "Антон Чехов"
+    },
+    {
+      "author_id": 5,
+      "name": "Николай Гоголь"
+    },
+    {
+      "author_id": 6,
+      "name": "Михаил Булгаков"
+    },
+    {
+      "author_id": 7,
+      "name": "Иван Тургенев"
+    },
+    {
+      "author_id": 8,
+      "name": "Владимир Набоков"
+    },
+    {
+      "author_id": 9,
+      "name": "Михаил Лермонтов"
+    },
+    {
+      "author_id": 10,
+      "name": "Сергей Есенин"
+    },
+    {
+      "author_id": 11,
+      "name": "Александр Дюма"
+    },
+    {
+      "author_id": 12,
+      "name": "Артур Конан Дойл"
+    },
+    {
+      "author_id": 13,
+      "name": "Агата Кристи"
+    },
+    {
+      "author_id": 14,
+      "name": "Джоан Роулинг"
+    },
+    {
+      "author_id": 15,
+      "name": "Джон Толкин"
+    }
+  ],
+  "books": [
+    {
+      "book_id": 1,
+      "title": "Война и мир",
+      "author_id": 1,
+      "price": 1200
+    },
+    {
+      "book_id": 2,
+      "title": "Анна Каренина",
+      "author_id": 1,
+      "price": 900
+    },
+    {
+      "book_id": 3,
+      "title": "Преступление и наказание",
+      "author_id": 2,
+      "price": 850
+    },
+    {
+      "book_id": 4,
+      "title": "Идиот",
+      "author_id": 2,
+      "price": 800
+    },
+    {
+      "book_id": 5,
+      "title": "Евгений Онегин",
+      "author_id": 3,
+      "price": 600
+    },
+    {
+      "book_id": 6,
+      "title": "Вишневый сад",
+      "author_id": 4,
+      "price": 450
+    },
+    {
+      "book_id": 7,
+      "title": "Мертвые души",
+      "author_id": 5,
+      "price": 750
+    },
+    {
+      "book_id": 8,
+      "title": "Мастер и Маргарита",
+      "author_id": 6,
+      "price": 950
+    },
+    {
+      "book_id": 9,
+      "title": "Отцы и дети",
+      "author_id": 7,
+      "price": 550
+    },
+    {
+      "book_id": 10,
+      "title": "Лолита",
+      "author_id": 8,
+      "price": 800
+    },
+    {
+      "book_id": 11,
+      "title": "Герой нашего времени",
+      "author_id": 9,
+      "price": 650
+    },
+    {
+      "book_id": 12,
+      "title": "Три мушкетера",
+      "author_id": 11,
+      "price": 700
+    },
+    {
+      "book_id": 13,
+      "title": "Шерлок Холмс",
+      "author_id": 12,
+      "price": 680
+    },
+    {
+      "book_id": 14,
+      "title": "Гарри Поттер",
+      "author_id": 14,
+      "price": 950
+    },
+    {
+      "book_id": 15,
+      "title": "Властелин колец",
+      "author_id": 15,
+      "price": 1100
+    }
+  ],
+  "customers": [
+    {
+      "customer_id": 1,
+      "name": "Валерий",
+      "balance": 5300.0
+    }
+  ],
+  "orders": [
+    {
+      "order_id": 11,
+      "customer_id": 1,
+      "items": [
+        {
+          "book_id": 12,
+          "quantity": 1,
+          "total": 700
+        }
+      ],
+      "total": 700
+    }
+  ],
+  "inventory": {
+    "1": 14,
+    "2": 15,
+    "3": 15,
+    "4": 15,
+    "5": 15,
+    "6": 15,
+    "7": 15,
+    "8": 15,
+    "9": 15,
+    "10": 15,
+    "11": 15,
+    "12": 14,
+    "13": 15,
+    "14": 15,
+    "15": 13
+  },
+  "next_order_id": 12
+}
